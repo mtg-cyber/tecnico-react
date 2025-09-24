@@ -1,0 +1,13 @@
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centra horizontalmente los elementos */
+  justify-content: center; /* Centra verticalmente los elementos si es necesario */ 
+  max-width: 350px; /* Ancho máximo para el formulario */
+  width: 90%; /* Ocupa el 90% del ancho en pantallas pequeñas */
+  margin: 0 auto; /* Centra el formulario en la página */
+}
+
+.login-form input {
+  margin-bottom: 10px; /* Espacio entre los campos de entrada */
+}
